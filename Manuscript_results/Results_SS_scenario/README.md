@@ -1,1 +1,3 @@
-Download T_out.dat for the SS scenario from the Kivu-Simstrat model repository and place it directly in this directory, retaining its original filename.
+**To reproduce manuscript result figures:** 
+
+Place into this directory `T_out.dat` for the Steady-State (SS) scenario from the Kivu-Simstrat model, retaining its original filename.

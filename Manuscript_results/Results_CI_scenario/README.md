@@ -1,1 +1,3 @@
-Download T_out.dat for the CI scenario from the Kivu-Simstrat model repository and place it directly in this directory, retaining its original filename.
+**To reproduce manuscript result figures:** 
+
+Place into this directory `T_out.dat` for the Climate Influence (CI) scenario from the Kivu-Simstrat model, retaining its original filename.
